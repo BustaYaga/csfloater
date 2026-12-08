@@ -5501,3 +5501,13 @@ Resumes at index:   138
 Stopped early: rate limit threshold reached mid-run (9/200 left, resets in 39m 26s)
 Outcome: rate_limit - terminated early
 ====
+
+==== Session: 2026-12-08T08:05:00.250418+00:00 ====
+Strata processed:   190/273
+Skins indexed:      107
+Elapsed:            588s
+Rate limit left:    10/200
+Resumes at index:   55
+Stopped early: rate limit threshold reached mid-run (10/200 left, resets in 29m 34s)
+Outcome: rate_limit - terminated early
+====
