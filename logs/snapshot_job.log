@@ -6041,3 +6041,13 @@ Resumes at index:   88
 Result: time budget reached - will resume next run.
 Outcome: time_budget - paused, resumable
 ====
+
+==== Session: 2026-12-22T02:05:02.599020+00:00 ====
+Strata processed:   190/273
+Skins indexed:      110
+Elapsed:            592s
+Rate limit left:    10/200
+Resumes at index:   5
+Stopped early: rate limit threshold reached mid-run (10/200 left, resets in 50m 10s)
+Outcome: rate_limit - terminated early
+====
